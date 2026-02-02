@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#0E121A"
+    android:orientation="vertical"
+    tools:context=".createNotesFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:ignore="UselessParent">
+
+    <TextView
+        android:id="@+id/judul_createNotes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins_black"
+        android:text="@string/judul" />
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:autofillHints="Judul"
+        android:inputType="textMultiLine"
+        android:paddingStart="20dp"
+        android:background="@drawable/searchrounded"
+        android:hint="@string/judul_hint"
+        android:textColorHint="#35374B"
+        tools:ignore="RtlSymmetry" />
+
+<!--    Deskripsi-->
+    <TextView
+        android:id="@+id/deskripsi_createNotes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="50dp"
+        android:textSize="30sp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins_black"
+        android:text="@string/deskripsi" />
+
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="400dp"
+        android:layout_height="300dp"
+        android:autofillHints="Deskripsi kolom"
+        android:inputType="textMultiLine"
+        android:paddingStart="20dp"
+        android:background="@drawable/searchrounded"
+        android:hint="@string/deskripsi_fill"
+        android:textColorHint="#35374B"
+        tools:ignore="RtlSymmetry" />
+
+
+<!--    Button Save-->
+    <Button
+        android:id="@+id/btnIDCreateNote"
+        android:layout_width="150dp"
+        android:layout_height="60dp"
+        android:text="@string/save"
+        android:textSize="30sp"
+        android:backgroundTint="#171c26"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/white"
+        android:layout_gravity="center"
+        />
+</LinearLayout>
+
+
+
+
+
+</androidx.core.widget.NestedScrollView>

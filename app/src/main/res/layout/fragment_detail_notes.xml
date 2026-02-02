@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#0E121A"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".detailNotesFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:id="@+id/titleDetailId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_medium"
+        android:text="@string/hello_blank_fragment"
+        android:textColor="@color/white"
+        android:textSize="35sp" />
+
+    <TextView
+        android:id="@+id/NameDetailId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_black"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        tools:text="by aldiansyah" />
+
+    <TextView
+        android:id="@+id/dateDetailId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_medium"
+        tools:text="02/02/2026"
+        android:textColor="#7AB2B2"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/descriptionDetailId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/poppins_medium"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+
+        tools:text="kkskkskskskskkkkskkskskskssnsjssjsjsjjsjsjsjsjsjsjjsjsjsj" />
+
+
+
+</LinearLayout>

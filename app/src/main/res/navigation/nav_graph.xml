@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/Home_notes">
+
+    <fragment
+        android:id="@+id/createNotesFragment"
+        android:name="com.example.notesapp.createNotesFragment"
+        android:label="fragment_create_notes"
+        tools:layout="@layout/fragment_create_notes" />
+    <fragment
+        android:id="@+id/createTaskFragment"
+        android:name="com.example.notesapp.createTaskFragment"
+        android:label="fragment_create_task"
+        tools:layout="@layout/fragment_create_task" />
+    <fragment
+        android:id="@+id/Home_notes"
+        android:name="com.example.notesapp.Home_notes"
+        android:label="fragment_home_notes"
+        tools:layout="@layout/fragment_home_notes" />
+    <fragment
+        android:id="@+id/detailNotesFragment"
+        android:name="com.example.notesapp.detailNotesFragment"
+        android:label="fragment_detail_notes"
+        tools:layout="@layout/fragment_detail_notes" />
+</navigation>

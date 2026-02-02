@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">NotesApp</string>
+    <string name="notes">Notes</string>
+    <string name="image_dark">TODO</string>
+    <string name="search">Search...</string>
+    <string name="search_icon">Search icon</string>
+    <string name="profile">Profile</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="judul">Judul</string>
+    <string name="judul_hint">Masukan judul catatan</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="save">Save</string>
+    <string name="deskripsi_fill">Masukan catatan anda disini...</string>
+    <string name="fiture_task_coming_soon">Fiture Task Coming Soon</string>
+    <string name="hello_word">hello word</string>
+</resources>

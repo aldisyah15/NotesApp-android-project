@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/searchrounded"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="20sp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    tools:ignore="RtlSymmetry"
+    android:layout_margin="8dp"
+    >
+
+    <TextView
+        android:id="@+id/judul_home"
+        tools:text="aaas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:fontFamily="@font/poppins_medium"
+        />
+
+    <TextView
+        android:id="@+id/deskripsi_home"
+        android:paddingTop="40dp"
+        android:paddingEnd="40dp"
+        tools:text="aaasnsnsnsnnsnsnsnsnsnnsnsnsnsnsnsnsnnsnsnnsn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#35374B"
+        android:textSize="15sp"
+        android:fontFamily="@font/poppins_medium"
+        />
+
+</FrameLayout>
