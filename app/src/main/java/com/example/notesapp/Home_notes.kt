@@ -28,6 +28,7 @@ class Home_notes : Fragment(R.layout.fragment_home_notes) {
                 putString("noteId", note.id)
                 putString("title", note.title)
                 putString("description", note.description)
+                putString("date", note.dateTime)
             }
 
             findNavController().navigate(R.id.detailNotesFragment, bundle)

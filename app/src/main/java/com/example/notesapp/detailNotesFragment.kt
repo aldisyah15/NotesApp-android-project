@@ -36,9 +36,11 @@ class detailNotesFragment : Fragment() {
 
         val title = arguments?.getString(("title"))
         val description = arguments?.getString("description")
+        val dateTime = arguments?.getString("date")
 
         binding.titleDetailId.text = title
         binding.descriptionDetailId.text = description
+        binding.dateDetailId.text = dateTime
 
     }
 }
